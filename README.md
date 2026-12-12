@@ -39,7 +39,7 @@ VS Code, Codex) is in the [MCP docs](https://metricraven.com/docs/mcp).
 
 - `.mcp.json`: the MetricRaven MCP server, `https://metricraven.com/api/mcp` (remote, Streamable HTTP over HTTPS). If you also added MetricRaven as a connector, it is the same server, so you see one set of tools.
 - `skills/get-started`: tells Claude which MetricRaven tools to use for charts, numbers, goals and funnels, the default period, and to ask before making any change.
-- `.claude-plugin/plugin.json`: the plugin manifest, with `.claude-plugin/icon.png` for the directory listing.
+- `.claude-plugin/plugin.json`: the plugin manifest.
 
 The plugin contains no scripts, hooks or local servers. It runs nothing on your computer.
 
