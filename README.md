@@ -5,20 +5,20 @@ traffic actually pays. Ask about your websites in plain language and get answers
 
 ## Your website's visitors
 
-MetricRaven measures visits to websites you own, for you as the site owner. Your visitors are told
-through your site's privacy notice and, where the law asks for it, your cookie banner:
+MetricRaven measures visits to websites the account owns, for the site owner. Visitors are told through
+the site's privacy notice and, where the law asks for it, its cookie banner.
 
-- By default MetricRaven uses no cookies and stores nothing in the visitor's browser. A longer-lived
-  visitor ID is kept only after the visitor accepts cookies in your banner.
-- Visitor names and emails exist only if you send them yourself (for example from your signup form or
-  your payment provider). Claude sees them only if you grant the optional Visitor details access.
-- Session replay is off until you turn it on. By default it records only visitors who accepted cookies,
-  never records what people type or card fields, and Claude sees only recording details (length, pages),
-  never the recordings.
-- If you turn off "Only record visitors who accepted cookies", you are responsible for describing
-  recordings in your privacy notice and for asking consent where the law requires it.
+- MetricRaven is cookieless by default and keeps nothing in the visitor's browser. A longer-lived visitor
+  ID is kept only after the visitor accepts cookies.
+- Visitor names and emails appear only when the site owner identifies its own customers. Claude sees them
+  only with the optional Visitor details permission.
+- Session replay is off by default. When on, by default it records only visitors who accepted cookies.
+  Typed text and card fields are never recorded. Claude sees recording details (length, pages), never
+  the recordings.
+- A site that records visitors without cookie consent must describe the recordings in its privacy notice
+  and ask for consent where the law requires it.
 
-Details are in the [consent guide](https://metricraven.com/docs/consent) and the
+More in the [consent guide](https://metricraven.com/docs/consent) and the
 [session replay guide](https://metricraven.com/docs/session-replay).
 
 ## Links
