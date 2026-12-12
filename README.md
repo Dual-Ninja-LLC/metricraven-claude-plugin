@@ -12,17 +12,11 @@ Cowork and Claude Code, and get answers and charts back:
 
 You need a MetricRaven account with a website: [sign up at MetricRaven](https://metricraven.com).
 
-## Install
+## Where to use it
 
-In Claude Code, add this repository as a plugin marketplace and install the plugin:
-
-```
-/plugin marketplace add Dual-Ninja-LLC/metricraven-claude-plugin
-/plugin install metricraven@metricraven
-```
-
-In Claude Desktop and claude.ai, MetricRaven is also in the [Connectors Directory](https://claude.ai/directory/metricraven).
-Setup for other clients (ChatGPT, Cursor, VS Code, Codex) is in the [MCP docs](https://metricraven.com/docs/mcp).
+Add MetricRaven from Claude's plugin directory. In Claude Desktop and claude.ai, MetricRaven is also in the
+[Connectors Directory](https://claude.ai/directory/metricraven). Setup for other clients (ChatGPT, Cursor, VS Code,
+Codex) is in the [MCP docs](https://metricraven.com/docs/mcp).
 
 ## What's inside
 
