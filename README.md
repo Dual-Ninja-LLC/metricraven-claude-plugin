@@ -10,17 +10,11 @@ Cowork and Claude Code, and get answers and charts back:
 - "Which referrers brought paying customers in the last 90 days?"
 - "Show my top pages by visitors this week."
 
-You need a MetricRaven account with a website: [sign up at MetricRaven](https://metricraven.com).
-
-## Where to use it
-
-Add MetricRaven from Claude's plugin directory. In Claude Desktop and claude.ai, MetricRaven is also in the
-[Connectors Directory](https://claude.ai/directory/metricraven). Setup for other clients (ChatGPT, Cursor, VS Code,
-Codex) is in the [MCP docs](https://metricraven.com/docs/mcp).
+It works with a MetricRaven account that tracks at least one website. MetricRaven is also in Claude's [Connectors Directory](https://claude.ai/directory/metricraven).
 
 ## What's inside
 
-- The MetricRaven MCP server, remote over HTTPS. If you also added MetricRaven as a connector, it is the same server, so you see one set of tools.
+- The MetricRaven MCP server, remote over HTTPS. It is the same server as the MetricRaven connector, so you see one set of tools.
 - A get-started skill: tells Claude which MetricRaven tools to use for charts, numbers, goals and funnels, the default period, and to ask before making any change.
 
 The plugin contains no code. It runs nothing on your computer.
@@ -33,7 +27,7 @@ full list of tools and their inputs is in the [tool reference](https://metricrav
 
 ## Sign-in and permissions
 
-The first time you use a MetricRaven tool, connect MetricRaven from the plugin's Connectors tab. Claude opens MetricRaven's sign-in (OAuth 2.1 with PKCE). You choose the access (read reports by default; visitor details and write access are optional) and which websites the connection can read. Write access adds websites, chart notes and alerts, changes goal labels, and creates or updates funnels, segments and page or link goals. An update replaces the saved definition, so Claude asks before making it. Through Claude, MetricRaven never deletes anything and never changes your team, bot settings or billing: those tools exist only for API access you create yourself in MetricRaven. Disconnect any time on the API & MCP page in MetricRaven.
+MetricRaven signs you in with OAuth 2.1 (PKCE) the first time Claude uses one of its tools. You choose the access (read reports by default; visitor details and write access are optional) and which websites the connection can read. Write access adds websites, chart notes and alerts, changes goal labels, and creates or updates funnels, segments and page or link goals. An update replaces the saved definition, so Claude asks before making it. Through Claude, MetricRaven never deletes anything and never changes your team, bot settings or billing: those tools exist only for API access you create yourself in MetricRaven. Disconnect any time on the API & MCP page in MetricRaven.
 
 ## Privacy
 
@@ -48,7 +42,7 @@ Without visitor details access, reports never include your visitors' names, emai
 
 - [Docs](https://metricraven.com/docs/mcp)
 - [Tool reference](https://metricraven.com/docs/mcp-tools)
-- [Dashboard and sign-up](https://metricraven.com)
+- [Dashboard](https://metricraven.com)
 - [Privacy policy](https://metricraven.com/legal/privacy)
 - [Terms](https://metricraven.com/legal/terms)
 
