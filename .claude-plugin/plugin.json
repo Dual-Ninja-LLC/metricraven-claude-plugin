@@ -1,7 +1,7 @@
 {
   "name": "metricraven",
   "displayName": "MetricRaven",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Privacy-friendly web analytics with revenue attribution. Ask about traffic, revenue, channels, pages, goals and funnels, and see interactive charts. Site owners tell their visitors through their privacy notice and cookie banner; tracking is cookieless by default, and session replay is off by default and then records only visitors who accepted cookies, never typed text.",
   "author": {
     "name": "Dual Ninja LLC",
